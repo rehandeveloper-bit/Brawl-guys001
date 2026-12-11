@@ -1,0 +1,8 @@
+{
+  "name": "Brawl Guys",
+  "description": "Brawl Guys — 3D multiplayer obstacle course battle royale game with physics obstacles, 6 original arenas, AI practice, and real-time WebSocket multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
